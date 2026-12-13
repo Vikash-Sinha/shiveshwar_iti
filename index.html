@@ -19,41 +19,19 @@
       --shadow: 0 12px 32px rgba(16,36,58,.09);
     }
     
-.hero {
-  background:
-    linear-gradient(
-      90deg,
-      rgba(16, 36, 58, 0.90) 0%,
-      rgba(16, 36, 58, 0.72) 55%,
-      rgba(16, 36, 58, 0.35) 100%
-    ),
-    url("images/hero-background.jpeg") center center / cover no-repeat;
-  color: white;
-  overflow: hidden;
-  min-height: 520px;
-  display: flex;
-  align-items: center;
-}
-.hero-inner {
-  display: grid;
-  grid-template-columns: 1.5fr 0.8fr;
-  align-items: center;
-  gap: 55px;
-  padding: 75px 0;
-}
-.hero-inner > div:first-child {
-  max-width: 720px;
-  max-width: 720px;
-}
-.hero-content {
-  max-width: 720px;
-}
-.hero p {
-  max-width: 590px;
-  color: #f0f5fa;
-  font-size: 1.08rem;
-  margin: 0 0 28px;
-}
+    .hero {
+      width: 100%;
+      padding: 0;
+      margin: 0;
+      overflow: hidden;
+    }
+    
+    .hero-image {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
 
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -239,39 +217,11 @@
 
   <main>
     <section class="hero" id="home">
-      <div class="container hero-inner">
-    
-        <!-- Left side: Main content -->
-        <div class="hero-content">
-          <span class="eyebrow">Build skills for your future</span>
-    
-          <h1>Learn a skill.<br>Build your future.</h1>
-    
-          <p>
-            Practical, career-focused vocational training at Shiveshwar Pvt ITI.
-            Develop technical skills through classroom learning and hands-on
-            workshop practice.
-          </p>
-    
-          <a class="button" href="#courses">Explore Courses</a>
-          <a class="button-outline" href="#contact">Admission Enquiry</a>
-        </div>
-    
-        <!-- Right side: Contact information -->
-        <div class="hero-contact">
-          <h3>📍 Visit Our Campus</h3>
-          <p>
-            Near Subhash Chowk, Khiriya Ghat,<br>
-            Bettiah, West Champaran,<br>
-            Bihar – 845438
-          </p>    
-          <h3>
-          <a href="tel:9536309555" class="contact-phone">
-           📞 +91 95363 09555
-          </a></h3>
-        </div>
-    
-      </div>
+      <img
+        src="images/hero-background.jpeg"
+        alt="Shiveshwar Pvt ITI"
+        class="hero-image"
+      />
     </section>
 
     <div class="container">
