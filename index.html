@@ -171,6 +171,10 @@
       .gallery-tile:first-child { grid-row: auto; }
     }
     @media (max-width: 600px) {
+      .hero-image {
+        height: 320px;
+        object-fit: fill;
+      }
       .container { width: min(100% - 28px, 1120px); }
       .nav { min-height: 68px; flex-wrap: wrap; padding: 10px 0; }
       nav { width: 100%; justify-content: space-between; order: 3; padding-bottom: 5px; }
